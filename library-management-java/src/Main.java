@@ -24,5 +24,9 @@ public class Main {
         library.returnBook("clean code");
         library.returnBook("clean code");
         library.returnBook("xyz");
+
+        library.addBook(new Book(2, "effective java", "joshua bloch"));
+        library.displayBooks();
+        ;
     }
 }

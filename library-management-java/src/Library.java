@@ -45,4 +45,10 @@ public class Library {
             System.out.println("Book returned: " + book.getTitle());
         }
     }
+    public void displayBooks(){
+        for(Book book : books){
+            System.out.println( book.getId() + " | " + book.getTitle() + " | " + book.getAuthor() + " | " + (book.isAvailable() ? "Available" : " Issued "));
+        }
+
+    }
     }
