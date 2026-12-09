@@ -1,5 +1,5 @@
 public class Main {
-    static void main() {
+    public static void main() {
         Book b = new Book(1, "Clean Code", "Robert Martin");
         System.out.println(b.getTitle());
          Member m = new Member(1, " Pranjal");
@@ -20,5 +20,9 @@ public class Main {
         library.issueBook("clean code");
         library.issueBook("clean code");
         library.issueBook("xyz");
+
+        library.returnBook("clean code");
+        library.returnBook("clean code");
+        library.returnBook("xyz");
     }
 }

@@ -1,3 +1,4 @@
+import java.sql.SQLOutput;
 import java.util.ArrayList;
 public class Library {
     private ArrayList<Book> books = new ArrayList<>();
@@ -31,6 +32,17 @@ public class Library {
         } else {
             book.setAvailable(false);
             System.out.println("Book issued: " + book.getTitle());
+        }
+    }
+    public void returnBook(String title){
+        Book book = searchBook(title);
+        if(book == null){
+            System.out.println("Book not found");
+        } else if(book.isAvailable()){
+            System.out.println("Book was not issued");
+        } else {
+            book.setAvailable(true);
+            System.out.println("Book returned: " + book.getTitle());
         }
     }
     }
